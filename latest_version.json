@@ -2,13 +2,14 @@
   "latest_version": "1.5.2",
   "min_supported": "1.5.2",
   "release_date": "2026-10-15",
-  "notes": "Updates now install themselves (this is the last one you install by hand). Finished txt files move to the project's txt folder, OmniProcessor can open with them loaded, and the app has a cleaner look. EC0 files named like BOX_ELI now match their box. Individual reports now run as fast as regular ones. The Project Tracker bar now lists and searches your state's trackers. Required for 1.5.1 and older.",
+  "notes": "Updates now install themselves (this is the last one you install by hand). Finished txt files move to the project's txt folder, OmniProcessor can open with them loaded, and the app has a cleaner look. EC0 files named like BOX_ELI now match their box. Individual reports now run as fast as regular ones. The Project Tracker bar now lists and searches your state's trackers. Required for 1.5.1 and older. This update asks for a one-time Rainbow Reader sign-in on each computer.",
   "download_url": "https://github.com/marksalhany/ec0-version/releases/download/v1.5.2/EC0.File.Buddy.v1.5.2.zip",
   "changelog": [
     {
       "version": "1.5.2",
       "date": "2026-10-15",
       "changes": [
+        "EC0 File Buddy now connects to the trackers with a one-time Rainbow Reader sign-in on each computer. The first time it opens after this update it asks for your Rainbow Reader username (or email) and password. The download no longer carries any keys.",
         "The Project Tracker bar now lists your state's trackers from Google Drive, newest first. Click it and pick one, or type a few letters of the project name or number to narrow the list. The state buttons at the top of the list show another state's trackers. Pasting a link and Use Working Tracker work like before.",
         "The trackers you opened last show at the top of that list (the separate Recent button for trackers is gone). Once a tracker loads, the bar shows its name instead of its link, and the button next to Use Working Tracker opens it in Google Sheets.",
         "Individual reports now run the same way as regular reports: EC0 File Buddy drives MTExec directly, with no mouse, keyboard or screen searches, so you can keep working while they run. The reports come out the same as before, about four times faster, and every saved Individual report is read back and checked like the regular ones.",
@@ -534,8 +535,19 @@
       ]
     }
   ],
-  "build": "2026-10-25T05:57:25Z",
-  "sha256": "79b07ab3d8d3934df166c4f1efc10f9f348fc57620e7bb6ed283a37e3380a5bc",
-  "mandatory": false,
-  "signature": "QMCRYBca6duTfn5+wUyNDRguvkiqyaKWo7RJtnyTXJ73mU4uxR1t59y+OcW+Gu1EddrL99dlUM42m94Ccz6sAA=="
+  "build": "2026-12-14T18:00:46Z",
+  "sha256": "e037d3233dc600341def4cdd117e06e827789a5852a933ef20e9722e8c0f7640",
+  "mandatory": true,
+  "signature": "jl6SkKnv7qU1J2kn0TY45xCtaxPMCU+apWKsnwAAqKiKZDtEmrsJp0iF+STOalWPoH0ZsG+O5jPoo8lrbSyTBQ==",
+  "access": {
+    "deny": [
+      "2f54d494ef80b3d042c198d1bfb6918d33acc836a4086decf96e2ab3d99453e9",
+      "37124f640052028b438c2372ab0f184b9ee1ed71db23a9f1b86b45321f00f4f1",
+      "9b18c375f9d6ff62fab3f7e595f2ae1645ee1b8612d0f6e5989886aa36dad7b2",
+      "e0555ffb4522259879009af0490680c6e50fcff00a4216496fbf00ed9d988ffe",
+      "e72b5a15d9ad5f798eceb190aea63080f6e0529399dd10194dbb62620c91d928",
+      "f7d15da2b0efeb60aae33eab89568d9e5a529cf6cf97dadede17632eb669c2f7"
+    ],
+    "signature": "dFSOGeA/M9Y3QVdJpwWnHQyQMtaNkLqjLHaPq/98l2X96S2HqT22IQDEIXbcbO4UX/i0RRNqSh16tJuBdrzTCw=="
+  }
 }
